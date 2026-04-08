@@ -4,58 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tech Forge 1 - Mostruário de Jogo</title>
-    <style>
-        /* Estilos base para funcionalidade e visual */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 20px;
-            text-align: center;
-            transition: 0.5s;
-        }
-        header {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            padding: 15px;
-            background-color: rgba(0, 0, 0, 0.05);
-            border-radius: 10px;
-            margin-bottom: 30px;
-        }
-        .container-jogo {
-            border: 2px solid #ddd;
-            border-radius: 20px;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        #conteudo-sensivel {
-            filter: blur(20px); /* ITEM 4: Inicia borrado */
-            transition: 1.2s;
-            margin-top: 20px;
-        }
-        .ficha-tecnica {
-            text-align: left;
-            display: inline-block;
-            background: rgba(100, 100, 100, 0.1);
-            padding: 20px;
-            border-radius: 10px;
-            margin: 20px 0;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 15px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-        }
-        button {
-            padding: 10px 20px;
-            cursor: pointer;
-            border-radius: 5px;
-            border: 1px solid #777;
-            font-weight: bold;
-        }
-    </style>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
@@ -108,49 +57,10 @@
 
         <div id="conteudo-sensivel">
             <h2>Galeria de Lançamento</h2>
-            <img src="https://via.placeholder.com/600x300?text=Trailer+Exclusivo+Cyber+Forge" alt="Imagem do Jogo">
+            <img src="imagens/lancamento.jpeg" alt="Imagem do Jogo">
         </div>
     </div>
 
-    <script>
-        // --- ITEM 1: 5 VARIÁVEIS EXCLUSIVAS ---
-        const nomeJogo = "Cyber Forge: Origins";
-        const devJogo = "Like Sistemas";
-        const genJogo = "Ação / RPG";
-        const platJogo = "PC e Consoles";
-        const precoJogo = "R$ 149,90";
-        const classJogo = "18 Anos";
-
-        document.getElementById("titulo-site").innerText = nomeJogo;
-        document.getElementById("info-dev").innerText = devJogo;
-        document.getElementById("info-gen").innerText = genJogo;
-        document.getElementById("info-plat").innerText = platJogo;
-        document.getElementById("info-preco").innerText = precoJogo;
-        document.getElementById("info-etaria").innerText = classJogo;
-
-        // --- ITEM 7: VERIFICAÇÃO DE LANÇAMENTO ---
-        const ANO_LANCAMENTO = 2026;
-        let anoAtual = new Date().getFullYear();
-
-        if (anoAtual == ANO_LANCAMENTO) {
-            alert("📢 NOTÍCIA: Este jogo é um GRANDE LANÇAMENTO deste ano!");
-        }
-
-        // --- ITEM 2 E 3: SEQUÊNCIA DE PROMPTS E LÓGICA DE ALERTA ---
-        let nomeVisitante = prompt("Bem-vindo ao site! Qual é o seu nome?");
-        let idadeVisitante = prompt("Olá, " + nomeVisitante + "! Qual é a sua idade para acessar o conteúdo sensível?");
-
-        if (idadeVisitante >= 18) {
-            // ITEM 3: FEEDBACK POSITIVO
-            alert("Parabéns, " + nomeVisitante + "! Seu acesso foi liberado com sucesso.");
-            // ITEM 4: MANIPULAÇÃO DE VISIBILIDADE
-            document.getElementById("conteudo-sensivel").style.filter = "none";
-        } else {
-            // ITEM 3: FEEDBACK NEGATIVO
-            alert("Lamentamos, " + nomeVisitante + ". Por segurança, as imagens do jogo permanecerão borradas.");
-            // ITEM 4: MANIPULAÇÃO DE VISIBILIDADE
-            document.getElementById("conteudo-sensivel").style.filter = "blur(20px)";
-        }
-    </script>
+    <script src="index.js"></script>
 </body>
 </html>
